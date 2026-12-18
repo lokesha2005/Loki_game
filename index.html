@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Indian Railways 3D Train Simulator</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/game-ui.css"></head><body>
+<div id="menu"><div class="card"><h1>Indian Railways <span>3D Simulator</span></h1>
+<label>Driver name</label><input id="name" value="Driver" maxlength="16">
+<div class="row"><div><label>Locomotive / Train</label><select id="train"></select></div><div><label>Route</label><select id="route"></select></div></div>
+<div class="row"><div><label>Mode</label><select id="mode"><option value="free">Free Drive</option><option value="stops">Passenger Express (stop at stations)</option><option value="timetable">Timetable (scored)</option></select></div>
+<div><label>Weather</label><select id="wx"><option>Sunny</option><option>Fog</option><option>Rain</option><option>Night</option></select></div></div>
+<button id="single">Play Single Player</button><hr style="border-color:#334;margin:16px 0">
+<div class="row"><div><label>Room name</label><input id="room" value="lobby"></div><div><label>Type</label><select id="priv"><option value="">Public</option><option value="1">Private</option></select></div></div>
+<button id="multi">Online Multiplayer: Create / Join Room</button><small id="err"></small><div id="pub"></div>
+<p><small>W/S throttle · B brake · Space emergency · H horn · L lights · C camera · R reverser · P pause · mouse drag in free cam</small></p></div></div>
+<div id="hud" class="hidden"><div id="info" class="pn"></div><div id="sig" class="pn">SIGNAL<div id="dot"></div><span id="sigt"></span></div>
+<div id="spd" class="pn"><span id="kmh">0</span> km/h<small id="thr"></small></div><div id="msg" class="pn"></div>
+<div id="map" class="pn"><canvas id="mc" width="180" height="26" style="width:180px;height:26px"></canvas></div>
+<div id="ctl"><button id="bT+">Throttle +</button><button id="bT-">Throttle -</button><button id="bB">Brake</button><button id="bH">Horn</button><button id="bL">Lights</button><button id="bC">Camera</button><button id="bF">Fullscreen</button></div>
+<div id="chat" class="pn hidden"><div id="log"></div><input id="ci" placeholder="Chat, Enter to send"></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="/socket.io/socket.io.js" onerror="window.io=null"></script>
+<script src="js/game.js"></script></body></html>

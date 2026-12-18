@@ -1,0 +1,7 @@
+*{box-sizing:border-box}body{margin:0;background:#0b0f19;color:#eee;font-family:system-ui,sans-serif;overflow:hidden}
+canvas{display:block}#menu{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(#1d2b4a,#080b12);z-index:10;overflow:auto}
+.card{background:#141b2d;border:1px solid #ff9933;border-radius:14px;padding:24px;width:min(520px,94vw);box-shadow:0 0 40px #ff993340}
+h1{margin:0 0 12px;color:#ff9933;font-size:24px}h1 span{color:#138808}label{display:block;margin:10px 0 3px;font-size:13px;color:#9ab}
+input,select,button{width:100%;padding:9px;border-radius:8px;border:1px solid #334;background:#0e1424;color:#fff;font-size:15px}
+button{background:#ff9933;color:#000;font-weight:700;cursor:pointer;margin-top:12px;border:0}button:hover{filter:brightness(1.1)}
+.row{display:flex;gap:8px}.hidden{display:none!important}small{color:#789}
